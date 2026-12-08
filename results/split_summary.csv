@@ -1,0 +1,4 @@
+,imágenes,personas,% ataques
+train,8211,10,59.0
+val,1686,3,58.3
+test,2717,3,61.9

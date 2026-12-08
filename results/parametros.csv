@@ -1,0 +1,4 @@
+Modelo,Parámetros
+CNN desde cero,101569
+MobileNetV2 (congelada),2259265
+MobileNetV2 (fine-tuning),2259265
