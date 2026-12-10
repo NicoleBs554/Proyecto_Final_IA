@@ -65,4 +65,4 @@ La prueba incluye solo tres personas; el resultado puede depender mucho de la pa
 3. Ejecuta las celdas en orden. Si los datos están en otra ruta, define `NUAA_DIR` antes de ejecutar el notebook.
 4. El notebook guarda métricas, partición, gráficas y pesos en `results/`. El entrenamiento puede tardar varios minutos o más según el hardware.
 
-Documentos complementarios: [informe](Informe.md) y [guion de presentación](Presentacion.md).
+Documentos complementarios: [informe](Informe.md)
